@@ -294,7 +294,7 @@ static void wlan_mac_reset(void)
 
 #ifdef CONFIG_CARL9170FW_RADIO_FUNCTIONS
 	/* 0x1c8960 write only */
-	rx_BB = get(AR9170_PHY_REG_SWITCH_CHAIN_0);
+	rx_BB = get_async(AR9170_PHY_REG_SWITCH_CHAIN_0);
 #endif /* CONFIG_CARL9170FW_RADIO_FUNCTIONS */
 
 	/* TX/RX must be stopped by now */
