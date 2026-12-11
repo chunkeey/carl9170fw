@@ -79,9 +79,9 @@ static inline __inline uint32_t readl_async(const volatile void *addr)
 {
 	uint32_t i = 0, read, tmp;
 
-	read = readl(addr);
+	tmp = readl(addr);
 	do {
-		tmp = read;
+		read = tmp;
 		tmp = readl(addr);
 		i++;
 	} while (tmp != read && i <= 10);
